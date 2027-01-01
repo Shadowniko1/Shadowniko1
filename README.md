@@ -2,7 +2,7 @@
 
 ###
 
-[<img align="right" height="180" src="https://github.com/Shadowniko1/pfps/blob/main/storage/pfp..jpg?raw=true"  />](https://github.com/Shadowniko1/pfps)
+[<img align="right" height="180" src="https://github.com/Shadowniko1/pfps/blob/main/storage/snww.jpg?raw=true"  />](https://github.com/Shadowniko1/pfps)
 
 ###
 
